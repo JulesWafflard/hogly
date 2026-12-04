@@ -1,7 +1,7 @@
 {
   "competition": "Division 2 – Saison régulière",
   "source": "https://www.hockeyfrance.com/competitions/championnats-seniors/d2/saison-reguliere/classements-2/",
-  "miseAJour": "2026-11-28T22:24:53.552Z",
+  "miseAJour": "2026-12-04T20:46:09.182Z",
   "poules": [
     {
       "nom": "Poule A",
@@ -58,9 +58,9 @@
           "victoiresProlong": 1,
           "defaitesProlong": 2,
           "defaites": 1,
-          "butsPour": 28,
-          "butsContre": 22,
-          "difference": 6
+          "butsPour": 27,
+          "butsContre": 20,
+          "difference": 7
         },
         {
           "rang": 5,
@@ -128,9 +128,9 @@
           "victoiresProlong": 1,
           "defaitesProlong": 0,
           "defaites": 5,
-          "butsPour": 26,
-          "butsContre": 55,
-          "difference": -29
+          "butsPour": 24,
+          "butsContre": 54,
+          "difference": -30
         },
         {
           "rang": 10,
