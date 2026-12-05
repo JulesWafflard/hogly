@@ -1,7 +1,7 @@
 {
   "competition": "Division 2 – Saison régulière",
   "source": "https://www.hockeyfrance.com/competitions/championnats-seniors/d2/saison-reguliere/classements-2/",
-  "miseAJour": "2026-12-05T20:25:53.934Z",
+  "miseAJour": "2026-12-05T22:38:24.032Z",
   "poules": [
     {
       "nom": "Poule A",
@@ -50,6 +50,20 @@
         },
         {
           "rang": 4,
+          "equipe": "ÉVRY-VIRY",
+          "logo": "https://hockeynet.fr/storage/logos_structures/otGtUVsCAW6Yk5TZj01l2ifZ5mrKvIswRWx2UNTV.png",
+          "points": 18,
+          "joues": 9,
+          "victoires": 5,
+          "victoiresProlong": 1,
+          "defaitesProlong": 1,
+          "defaites": 2,
+          "butsPour": 45,
+          "butsContre": 25,
+          "difference": 20
+        },
+        {
+          "rang": 5,
           "equipe": "CHÂLONS-EN-CHAMPAGNE",
           "logo": "https://hockeynet.fr/storage/logos_structures/nsPtzdJhzCosiui4I9QN3UrxXkF3GKxdVKJxjo9u.png",
           "points": 16,
@@ -61,20 +75,6 @@
           "butsPour": 27,
           "butsContre": 20,
           "difference": 7
-        },
-        {
-          "rang": 5,
-          "equipe": "ÉVRY-VIRY",
-          "logo": "https://hockeynet.fr/storage/logos_structures/otGtUVsCAW6Yk5TZj01l2ifZ5mrKvIswRWx2UNTV.png",
-          "points": 15,
-          "joues": 8,
-          "victoires": 4,
-          "victoiresProlong": 1,
-          "defaitesProlong": 1,
-          "defaites": 2,
-          "butsPour": 40,
-          "butsContre": 24,
-          "difference": 16
         },
         {
           "rang": 6,
@@ -137,14 +137,14 @@
           "equipe": "COURBEVOIE",
           "logo": "https://hockeynet.fr/storage/logos_structures/rpBHXM8tEcymVXcIyYtu3Droz1r4NpPHMGBQ5OIP.png",
           "points": 5,
-          "joues": 8,
+          "joues": 9,
           "victoires": 1,
           "victoiresProlong": 0,
           "defaitesProlong": 2,
-          "defaites": 5,
-          "butsPour": 20,
-          "butsContre": 32,
-          "difference": -12
+          "defaites": 6,
+          "butsPour": 21,
+          "butsContre": 37,
+          "difference": -16
         }
       ]
     },
@@ -155,29 +155,29 @@
           "rang": 1,
           "equipe": "MONTPELLIER",
           "logo": "https://hockeynet.fr/storage/logos_structures/9fTTfEzmpYFv55kveC8kEe2jcQgww0EanwzFrqja.png",
-          "points": 22,
-          "joues": 9,
-          "victoires": 7,
+          "points": 25,
+          "joues": 10,
+          "victoires": 8,
           "victoiresProlong": 0,
           "defaitesProlong": 1,
           "defaites": 1,
-          "butsPour": 36,
-          "butsContre": 22,
-          "difference": 14
+          "butsPour": 43,
+          "butsContre": 24,
+          "difference": 19
         },
         {
           "rang": 2,
           "equipe": "CLERMONT-FERRAND",
           "logo": "https://hockeynet.fr/storage/logos_structures/Fd04LzSShvtzmlpLFJZwoWiPywSAJ1OPe6zYEEip.png",
-          "points": 20,
-          "joues": 8,
-          "victoires": 6,
+          "points": 23,
+          "joues": 9,
+          "victoires": 7,
           "victoiresProlong": 1,
           "defaitesProlong": 0,
           "defaites": 1,
-          "butsPour": 50,
-          "butsContre": 24,
-          "difference": 26
+          "butsPour": 56,
+          "butsContre": 26,
+          "difference": 30
         },
         {
           "rang": 3,
@@ -197,43 +197,43 @@
           "rang": 4,
           "equipe": "ANNECY",
           "logo": "https://hockeynet.fr/storage/logos_structures/9wG9pObyfOr7IhWS2GXBZODJBmqD0z8KJVwX9O5j.png",
-          "points": 13,
-          "joues": 8,
-          "victoires": 3,
+          "points": 16,
+          "joues": 9,
+          "victoires": 4,
           "victoiresProlong": 2,
           "defaitesProlong": 0,
           "defaites": 3,
-          "butsPour": 35,
-          "butsContre": 28,
-          "difference": 7
+          "butsPour": 42,
+          "butsContre": 31,
+          "difference": 11
         },
         {
           "rang": 5,
-          "equipe": "TOULON",
-          "logo": "https://hockeynet.fr/storage/logos_equipes/254/6KNAse5chYLqLy6ECT0Q34oviKdsOqDdPzMgHNU3.jpg",
-          "points": 13,
-          "joues": 8,
-          "victoires": 4,
-          "victoiresProlong": 0,
-          "defaitesProlong": 1,
-          "defaites": 3,
-          "butsPour": 43,
-          "butsContre": 47,
-          "difference": -4
-        },
-        {
-          "rang": 6,
           "equipe": "HCMP",
           "logo": "https://hockeynet.fr/storage/logos_structures/x2uWL8QwTyHGwQEG37JjNstzAhDsQJ8aFOIKpM4H.png",
-          "points": 11,
-          "joues": 8,
-          "victoires": 3,
+          "points": 14,
+          "joues": 9,
+          "victoires": 4,
           "victoiresProlong": 1,
           "defaitesProlong": 0,
           "defaites": 4,
-          "butsPour": 39,
-          "butsContre": 37,
-          "difference": 2
+          "butsPour": 47,
+          "butsContre": 39,
+          "difference": 8
+        },
+        {
+          "rang": 6,
+          "equipe": "TOULON",
+          "logo": "https://hockeynet.fr/storage/logos_equipes/254/6KNAse5chYLqLy6ECT0Q34oviKdsOqDdPzMgHNU3.jpg",
+          "points": 13,
+          "joues": 9,
+          "victoires": 4,
+          "victoiresProlong": 0,
+          "defaitesProlong": 1,
+          "defaites": 4,
+          "butsPour": 45,
+          "butsContre": 55,
+          "difference": -10
         },
         {
           "rang": 7,
@@ -254,42 +254,42 @@
           "equipe": "TOULOUSE BLAGNAC",
           "logo": "https://hockeynet.fr/storage/logos_structures/9SxLfkuleeaftCMd1E0lBbhIl9rnnv5jvDm5F9u3.png",
           "points": 6,
-          "joues": 8,
+          "joues": 9,
           "victoires": 1,
           "victoiresProlong": 1,
           "defaitesProlong": 1,
-          "defaites": 5,
-          "butsPour": 26,
-          "butsContre": 33,
-          "difference": -7
+          "defaites": 6,
+          "butsPour": 29,
+          "butsContre": 40,
+          "difference": -11
         },
         {
           "rang": 9,
           "equipe": "MULHOUSE",
           "logo": "https://hockeynet.fr/storage/logos_equipes/189/DgGy9tA2NCtN2lgM5uJnVB4f01UR5P51ra9OggYZ.jpg",
           "points": 6,
-          "joues": 9,
+          "joues": 10,
           "victoires": 2,
           "victoiresProlong": 0,
           "defaitesProlong": 0,
-          "defaites": 7,
-          "butsPour": 31,
-          "butsContre": 49,
-          "difference": -18
+          "defaites": 8,
+          "butsPour": 33,
+          "butsContre": 56,
+          "difference": -23
         },
         {
           "rang": 10,
           "equipe": "DIJON",
           "logo": "https://hockeynet.fr/storage/logos_structures/0waO1iXRUC13jp535uH3QBW8E5kvSptTmMw7Rmq1.png",
           "points": 6,
-          "joues": 9,
+          "joues": 10,
           "victoires": 1,
           "victoiresProlong": 1,
           "defaitesProlong": 1,
-          "defaites": 6,
-          "butsPour": 30,
-          "butsContre": 56,
-          "difference": -26
+          "defaites": 7,
+          "butsPour": 32,
+          "butsContre": 62,
+          "difference": -30
         }
       ]
     }
