@@ -1,13 +1,27 @@
 {
   "competition": "Division 2 – Saison régulière",
   "source": "https://www.hockeyfrance.com/competitions/championnats-seniors/d2/saison-reguliere/classements-2/",
-  "miseAJour": "2026-12-04T20:46:09.182Z",
+  "miseAJour": "2026-12-05T20:25:53.934Z",
   "poules": [
     {
       "nom": "Poule A",
       "equipes": [
         {
           "rang": 1,
+          "equipe": "HOGLY",
+          "logo": "https://hockeynet.fr/storage/logos_structures/470Q7VLLHMYRmOkSvslXDevM4Uam9P7RnLzYDHcf.png",
+          "points": 22,
+          "joues": 10,
+          "victoires": 6,
+          "victoiresProlong": 2,
+          "defaitesProlong": 0,
+          "defaites": 2,
+          "butsPour": 40,
+          "butsContre": 29,
+          "difference": 11
+        },
+        {
+          "rang": 2,
           "equipe": "FRANCAIS VOLANTS",
           "logo": "https://hockeynet.fr/storage/logos_equipes/421/G4XQG8O9yN8iafPVp37XiyWmd1q8wqhYvljd4hRb.png",
           "points": 20,
@@ -21,32 +35,18 @@
           "difference": 14
         },
         {
-          "rang": 2,
-          "equipe": "HOGLY",
-          "logo": "https://hockeynet.fr/storage/logos_structures/470Q7VLLHMYRmOkSvslXDevM4Uam9P7RnLzYDHcf.png",
-          "points": 19,
-          "joues": 9,
-          "victoires": 5,
-          "victoiresProlong": 2,
-          "defaitesProlong": 0,
-          "defaites": 2,
-          "butsPour": 35,
-          "butsContre": 26,
-          "difference": 9
-        },
-        {
           "rang": 3,
           "equipe": "BREST",
           "logo": "https://hockeynet.fr/storage/logos_structures/htxPtc6ttXYmBIscg6ykNsfbXWdeiuVLgNTQ3IkB.png",
           "points": 19,
-          "joues": 9,
+          "joues": 10,
           "victoires": 6,
           "victoiresProlong": 0,
           "defaitesProlong": 1,
-          "defaites": 2,
-          "butsPour": 41,
-          "butsContre": 29,
-          "difference": 12
+          "defaites": 3,
+          "butsPour": 44,
+          "butsContre": 34,
+          "difference": 10
         },
         {
           "rang": 4,
@@ -78,59 +78,59 @@
         },
         {
           "rang": 6,
-          "equipe": "REIMS",
-          "logo": "https://hockeynet.fr/storage/logos_structures/GeMID3yvJ5IWdBkFs9fAD2HO6im39Wj4lz1ZSleY.png",
-          "points": 10,
-          "joues": 8,
-          "victoires": 2,
-          "victoiresProlong": 2,
-          "defaitesProlong": 0,
-          "defaites": 4,
-          "butsPour": 22,
-          "butsContre": 25,
-          "difference": -3
-        },
-        {
-          "rang": 7,
           "equipe": "LUXEMBOURG",
           "logo": "https://hockeynet.fr/storage/logos_structures/Hha4Kl7Nx2F6OgMjvk6KyReObd5a3FhlSngs51r8.png",
-          "points": 10,
-          "joues": 9,
-          "victoires": 3,
+          "points": 13,
+          "joues": 10,
+          "victoires": 4,
           "victoiresProlong": 0,
           "defaitesProlong": 1,
           "defaites": 5,
-          "butsPour": 31,
-          "butsContre": 33,
-          "difference": -2
+          "butsPour": 34,
+          "butsContre": 34,
+          "difference": 0
+        },
+        {
+          "rang": 7,
+          "equipe": "REIMS",
+          "logo": "https://hockeynet.fr/storage/logos_structures/GeMID3yvJ5IWdBkFs9fAD2HO6im39Wj4lz1ZSleY.png",
+          "points": 10,
+          "joues": 9,
+          "victoires": 2,
+          "victoiresProlong": 2,
+          "defaitesProlong": 0,
+          "defaites": 5,
+          "butsPour": 23,
+          "butsContre": 28,
+          "difference": -5
         },
         {
           "rang": 8,
           "equipe": "ORLÉANS",
           "logo": "https://hockeynet.fr/storage/logos_structures/NkWeJ3zqR4jhBcrBOL2hKE5ieeqvkWStJMXSCaqe.png",
-          "points": 7,
-          "joues": 9,
-          "victoires": 1,
+          "points": 10,
+          "joues": 10,
+          "victoires": 2,
           "victoiresProlong": 2,
           "defaitesProlong": 0,
           "defaites": 6,
-          "butsPour": 38,
-          "butsContre": 49,
-          "difference": -11
+          "butsPour": 46,
+          "butsContre": 53,
+          "difference": -7
         },
         {
           "rang": 9,
           "equipe": "WASQUEHAL",
           "logo": "https://hockeynet.fr/storage/logos_structures/8aANEUHvaGBPgtSZytleQA47PRGr4d4SWjDp7w1t.png",
           "points": 5,
-          "joues": 7,
+          "joues": 8,
           "victoires": 1,
           "victoiresProlong": 1,
           "defaitesProlong": 0,
-          "defaites": 5,
-          "butsPour": 24,
-          "butsContre": 54,
-          "difference": -30
+          "defaites": 6,
+          "butsPour": 28,
+          "butsContre": 62,
+          "difference": -34
         },
         {
           "rang": 10,
