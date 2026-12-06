@@ -1,7 +1,7 @@
 {
   "competition": "Division 2 – Saison régulière",
   "source": "https://www.hockeyfrance.com/competitions/championnats-seniors/d2/saison-reguliere/classements-2/",
-  "miseAJour": "2026-12-05T22:38:24.032Z",
+  "miseAJour": "2026-12-06T20:27:36.847Z",
   "poules": [
     {
       "nom": "Poule A",
@@ -36,6 +36,20 @@
         },
         {
           "rang": 3,
+          "equipe": "CHÂLONS-EN-CHAMPAGNE",
+          "logo": "https://hockeynet.fr/storage/logos_structures/nsPtzdJhzCosiui4I9QN3UrxXkF3GKxdVKJxjo9u.png",
+          "points": 19,
+          "joues": 9,
+          "victoires": 5,
+          "victoiresProlong": 1,
+          "defaitesProlong": 2,
+          "defaites": 1,
+          "butsPour": 33,
+          "butsContre": 22,
+          "difference": 11
+        },
+        {
+          "rang": 4,
           "equipe": "BREST",
           "logo": "https://hockeynet.fr/storage/logos_structures/htxPtc6ttXYmBIscg6ykNsfbXWdeiuVLgNTQ3IkB.png",
           "points": 19,
@@ -49,7 +63,7 @@
           "difference": 10
         },
         {
-          "rang": 4,
+          "rang": 5,
           "equipe": "ÉVRY-VIRY",
           "logo": "https://hockeynet.fr/storage/logos_structures/otGtUVsCAW6Yk5TZj01l2ifZ5mrKvIswRWx2UNTV.png",
           "points": 18,
@@ -61,20 +75,6 @@
           "butsPour": 45,
           "butsContre": 25,
           "difference": 20
-        },
-        {
-          "rang": 5,
-          "equipe": "CHÂLONS-EN-CHAMPAGNE",
-          "logo": "https://hockeynet.fr/storage/logos_structures/nsPtzdJhzCosiui4I9QN3UrxXkF3GKxdVKJxjo9u.png",
-          "points": 16,
-          "joues": 8,
-          "victoires": 4,
-          "victoiresProlong": 1,
-          "defaitesProlong": 2,
-          "defaites": 1,
-          "butsPour": 27,
-          "butsContre": 20,
-          "difference": 7
         },
         {
           "rang": 6,
@@ -123,14 +123,14 @@
           "equipe": "WASQUEHAL",
           "logo": "https://hockeynet.fr/storage/logos_structures/8aANEUHvaGBPgtSZytleQA47PRGr4d4SWjDp7w1t.png",
           "points": 5,
-          "joues": 8,
+          "joues": 9,
           "victoires": 1,
           "victoiresProlong": 1,
           "defaitesProlong": 0,
-          "defaites": 6,
-          "butsPour": 28,
-          "butsContre": 62,
-          "difference": -34
+          "defaites": 7,
+          "butsPour": 30,
+          "butsContre": 68,
+          "difference": -38
         },
         {
           "rang": 10,
