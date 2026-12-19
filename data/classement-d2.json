@@ -1,7 +1,7 @@
 {
   "competition": "Division 2 – Saison régulière",
   "source": "https://www.hockeyfrance.com/competitions/championnats-seniors/d2/saison-reguliere/classements-2/",
-  "miseAJour": "2026-12-13T05:57:03.957Z",
+  "miseAJour": "2026-12-19T19:37:00.415Z",
   "poules": [
     {
       "nom": "Poule A",
@@ -64,6 +64,20 @@
         },
         {
           "rang": 5,
+          "equipe": "LUXEMBOURG",
+          "logo": "https://hockeynet.fr/storage/logos_structures/Hha4Kl7Nx2F6OgMjvk6KyReObd5a3FhlSngs51r8.png",
+          "points": 19,
+          "joues": 12,
+          "victoires": 6,
+          "victoiresProlong": 0,
+          "defaitesProlong": 1,
+          "defaites": 5,
+          "butsPour": 42,
+          "butsContre": 38,
+          "difference": 4
+        },
+        {
+          "rang": 6,
           "equipe": "ÉVRY-VIRY",
           "logo": "https://hockeynet.fr/storage/logos_structures/otGtUVsCAW6Yk5TZj01l2ifZ5mrKvIswRWx2UNTV.png",
           "points": 18,
@@ -75,20 +89,6 @@
           "butsPour": 47,
           "butsContre": 29,
           "difference": 18
-        },
-        {
-          "rang": 6,
-          "equipe": "LUXEMBOURG",
-          "logo": "https://hockeynet.fr/storage/logos_structures/Hha4Kl7Nx2F6OgMjvk6KyReObd5a3FhlSngs51r8.png",
-          "points": 16,
-          "joues": 11,
-          "victoires": 5,
-          "victoiresProlong": 0,
-          "defaitesProlong": 1,
-          "defaites": 5,
-          "butsPour": 38,
-          "butsContre": 36,
-          "difference": 2
         },
         {
           "rang": 7,
@@ -109,14 +109,14 @@
           "equipe": "ORLÉANS",
           "logo": "https://hockeynet.fr/storage/logos_structures/NkWeJ3zqR4jhBcrBOL2hKE5ieeqvkWStJMXSCaqe.png",
           "points": 10,
-          "joues": 11,
+          "joues": 12,
           "victoires": 2,
           "victoiresProlong": 2,
           "defaitesProlong": 0,
-          "defaites": 7,
-          "butsPour": 50,
-          "butsContre": 58,
-          "difference": -8
+          "defaites": 8,
+          "butsPour": 52,
+          "butsContre": 62,
+          "difference": -10
         },
         {
           "rang": 9,
